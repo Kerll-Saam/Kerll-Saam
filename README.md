@@ -37,11 +37,6 @@ e identificação de possíveis IPs suspeitos em redes Wi-Fi.
 <a href="mailto:kerllonsousa2009@gmail.com">           
 <img src="https://img.shields.io/badge/Gmail-5a5b66?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
           
-<a href="https://www.instagram.com/_ikarro/?igsh=dnFxNmZ1azc1dWk3#">
-<img src="https://img.shields.io/badge/Instagram-5a5b66?style=for-the-badge&logo=instagram&logoColor=white"alt="Instagram">
-</a>
-
-<br>
 
 
 
