@@ -43,10 +43,6 @@ e identificação de possíveis IPs suspeitos em redes Wi-Fi.
 
 <br>
 
-<a href="https://discord.com/users/seu-id">
-<img src="https://img.shields.io/badge/Discord-5a5b66?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-</a>
-</div>
 
 
 ##
