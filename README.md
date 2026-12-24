@@ -21,12 +21,6 @@ de tráfego.
 incluindo uma ferramenta em Python integrada ao Wireshark para análise de tráfego
 e identificação de possíveis IPs suspeitos em redes Wi-Fi.
   </p>          
-
-##
-
-<div align="center">
-<a href="mailto:kerllonsousa2009@gmail.com">           
-<img src="https://img.shields.io/badge/Gmail-5a5b66?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
           
 
 
