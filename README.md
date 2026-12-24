@@ -29,11 +29,9 @@ e identificação de possíveis IPs suspeitos em redes Wi-Fi.
 
 <div align="center">
   <h3>Linguagens e ferramentas</h3>
-  <img align="center" alt="Python" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
   <img align="center" alt="C#" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
   <img align="center" alt="Bash" height="40" width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Bash-Dark.svg" />
   <img align="center" alt="Wireshark" height="40" width="40" src="https://raw.githubusercontent.com/boundary/wireshark/refs/heads/master/image/wireshark.ico" />
-  <img align="center" alt="Kali Linux" height="40" width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Kali-Dark.svg" />
   <img align="center" alt="Visual Studio" height="40" width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/VisualStudio-Dark.svg" />
 </div>
 
