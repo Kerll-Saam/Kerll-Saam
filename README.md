@@ -2,15 +2,6 @@
 
           
 
-</div>
-
-<div align="center">
-<a href="#"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=2500&pause=1000&color=D8DEE9&background=FFFFFF00&center=true&vCenter=true&width=500&lines=Seja+Bem+Vindo" alt="Typing Animation" /></a>
-
-</div>
-
-##
-
 <p align="center">
   Sou estudante de Engenharia de Software e desenvolvedor em formação,
 com interesse em Desenvolvimento de Software, Redes e Segurança da Informação.
